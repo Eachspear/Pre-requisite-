@@ -1,0 +1,13 @@
+Normalization is the process of organizing data to reduce redundancy.
+
+First Normal Form (1NF):
+- No repeating groups
+- All attributes contain atomic values
+
+Second Normal Form (2NF):
+- Table must be in 1NF
+- No partial dependency on primary key
+
+Third Normal Form (3NF):
+- Table must be in 2NF
+- No transitive dependency
